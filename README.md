@@ -261,7 +261,7 @@ This version was rebuilt by me using Node so that multiple Deobf instances can r
 </div>
 
 If these tools are useful to you, you can help fund future projects by sending
-crypto to the addresses below. Thank you for the support. — **@adi.codz** (Discord)
+crypto to the addresses below. Thank you for the support. — **@limitedforlife** (Discord)
 
 | Network | Address | Scan |
 |---|---|---|
